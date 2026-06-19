@@ -10,7 +10,7 @@ def add (a,b)
     return a + b
 def sub (a,b)
     return a - b
-def mult (a,b)
+def mult (a,c)
     return a * b
 def dev (a, b)
     return a/b
@@ -18,7 +18,7 @@ print("Hii")
 print("how are you doing?")
 
 print("hi Reza")
-print ("HI Raha")
+
 print("Hi Fatame")
 print("Hi Fatame")
 print ("Ghashang")
