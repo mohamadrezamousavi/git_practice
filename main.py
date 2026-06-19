@@ -9,3 +9,5 @@ print("Hii")
 print("how are you doing?")
 
 print("hi Reza")
+print ("HI Raha")
+print("Hi Fatame")
