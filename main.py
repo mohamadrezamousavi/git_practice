@@ -4,6 +4,9 @@ print(x)
 
 aray = [1, 2 , 3]
 def add (a,b)
+    """
+    this is add function
+    """
     return a + b
 def sub (a,b)
     return a - b
