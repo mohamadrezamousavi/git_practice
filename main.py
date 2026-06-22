@@ -14,8 +14,8 @@ def mult (a,c)
     return "Hi"
 def dev (a, b)
     return a/b
-print("Hii")
-print("how are you doing?")
+print("Hii")  
+print("how are you doing?") 
 
 print("hi Reza")
 
