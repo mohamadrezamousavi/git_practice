@@ -18,5 +18,5 @@ int main ()
 
 void Double( int *aptr)
 {
-    *aptr *= 2;
+    *aptr *= 2; 
 }
