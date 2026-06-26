@@ -1,4 +1,5 @@
 #include <stdio.h>
+void Double( int *aptr);
 
 int main ()
 {
@@ -10,6 +11,12 @@ int main ()
     scanf("%d", &b);
     printf("a is: %d\n", a);
     printf("b is: %d\n", b);
+    Double(&a);
+    printf("now a is: %d", a);
     return 0;
 }   
 
+void Double( int *aptr)
+{
+    *aptr *= 2;
+}
